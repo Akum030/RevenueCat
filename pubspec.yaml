@@ -1,0 +1,43 @@
+name: portfolio_x_ray
+description: InvestPulse - Track all your investments in one place.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # API & Async
+  http: ^1.2.0
+  
+  # Persistence
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # UI & Charts
+  fl_chart: ^0.66.0
+  google_fonts: ^6.1.0
+  intl: ^0.19.0
+  
+  # Purchases
+  purchases_flutter: ^8.0.0
+  
+  # Utilities
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# Note: flutter_launcher_icons not needed - using custom XML drawables instead  
+
+flutter:
+  uses-material-design: true
+  # No external assets needed - icons are vector XML in android/app/src/main/res/drawable/

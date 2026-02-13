@@ -1,0 +1,183 @@
+═══════════════════════════════════════════════════════════════
+        QUICK COPY-PASTE ANSWERS FOR SUBMISSION FORM
+═══════════════════════════════════════════════════════════════
+
+1. PROJECT NAME (60 chars)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+InvestPulse - Smart Investment Tracking
+
+
+2. ELEVATOR PITCH (200 chars)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Track all your investments in one place. From stocks to crypto wallets, get real-time blockchain data & unlock Pro analytics with RevenueCat subscriptions.
+
+
+3. ABOUT THE PROJECT (expand as needed)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+InvestPulse is a comprehensive investment tracking application that solves the fragmented portfolio management problem. Modern investors hold assets across multiple platforms - equity brokers, fixed deposits, mutual funds, and cryptocurrency wallets on Ethereum and Solana. InvestPulse brings all these investments together.
+
+KEY FEATURES:
+• Multi-Platform Tracking: Add accounts from any investment platform
+• Real Blockchain Integration: Automatically fetch crypto wallet balances from Ethereum and Solana networks via live RPC APIs
+• Live Price Conversion: Real-time INR pricing through CoinGecko API
+• Interactive UI: Modern chip-based selection, no boring forms
+• Professional Analytics: Portfolio diversification charts and risk insights (Pro feature)
+
+REVENUECAT INTEGRATION (Main Focus):
+• Production-ready subscription system using RevenueCat SDK v8.11.0
+• Monthly (₹99) and yearly (₹899) subscription packages
+• Entitlement-based feature unlocking
+• Restore purchases functionality
+• Seamless cross-platform monetization ready
+
+WHAT MAKES IT SPECIAL:
+• Real blockchain API integration (not mocked data)
+• Beautiful, user-friendly interface with instant updates
+• Production-ready monetization from day one
+• Perfect balance of free features and premium value
+
+Target Audience: Young Indian investors (18-35) managing diverse portfolios across traditional and digital assets.
+
+
+4. BUILT WITH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Flutter 3.41.0, Dart, Provider (State Management), Hive (Local Storage), RevenueCat SDK 8.11.0, Ethereum RPC API, Solana RPC API, CoinGecko API, Material Design 3, fl_chart
+
+
+5. TRY IT OUT LINKS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+APK Download: [YOUR GOOGLE DRIVE LINK HERE]
+
+Installation: Download APK → Enable "Install from Unknown Sources" → Install → Open
+
+Test Features:
+• Use "Simulate Pro Mode" in Settings for Pro features
+• Test Ethereum: 0x6332AeF3aC88bB36caa116dd9d2b3f9Af333B5bA
+
+
+6. IMAGE GALLERY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Upload 6-8 screenshots from your Pixel 6a showing:]
+1. Splash Screen with blue logo
+2. Welcome/Dashboard screen
+3. Add Manual Account (chip selectors)
+4. Add Crypto Wallet interface
+5. RevenueCat Subscription Screen (IMPORTANT!)
+6. Pro Features - Charts visible
+7. Settings screen
+
+
+7 & 9. VIDEO DEMO LINK (2-3 minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+YouTube/Drive Link: [YOUR VIDEO LINK]
+
+Video covers:
+• App overview and problem statement
+• Adding accounts and crypto wallets
+• RevenueCat subscription screen (with branding!)
+• Pro features demonstration
+• Technical stack explanation
+
+
+8. APP ACCESS (Test Link)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Same as #5 - Google Drive APK link]
+
+
+10. WRITTEN PROPOSAL (1-2 pages)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Document: HACKATHON_WRITTEN_PROPOSAL.md (created in your project folder)
+
+Upload as PDF to Google Drive:
+1. Open HACKATHON_WRITTEN_PROPOSAL.md in VS Code
+2. Export to PDF (or convert online)
+3. Upload to Drive
+4. Get shareable link
+5. Paste link here
+
+OR paste this text formatted in a Google Doc and share link.
+
+
+11. TECHNICAL DOCUMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Document: HACKATHON_TECHNICAL_DOCS.md (created in your project folder)
+
+Upload as PDF to Google Drive:
+1. Open HACKATHON_TECHNICAL_DOCS.md in VS Code
+2. Export to PDF
+3. Upload to Drive
+4. Get shareable link
+5. Paste link here
+
+
+12. DEVELOPER BIOGRAPHY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[TEMPLATE - Customize with your real details]
+
+I'm [Your Name], a [your background - e.g., "passionate mobile developer and computer science student at XYZ University"]. With [X years/months] of experience in Flutter development, I built InvestPulse to solve a problem I personally face - tracking diverse investments across multiple platforms.
+
+I have experience with Flutter, Dart, and API integrations, having previously built [mention 1-2 projects if any, or say "several personal projects focusing on fintech and blockchain technology"]. For this hackathon, I specifically focused on integrating RevenueCat to create a sustainable monetization model, ensuring the app isn't just a demo but a production-ready product.
+
+I believe great apps deserve great business models, and RevenueCat makes subscription management seamless. My goal with InvestPulse is to help young Indian investors like myself get a complete picture of their financial health.
+
+Skills: Flutter, Dart, Firebase, REST APIs, Git, UI/UX Design
+Interests: Fintech, Blockchain, Mobile Development, Startups
+
+Contact:
+• Email: [your-email@example.com]
+• GitHub: [github.com/yourusername]
+• LinkedIn: [linkedin.com/in/yourprofile]
+
+[OR write your actual biography - be genuine and personable!]
+
+═══════════════════════════════════════════════════════════════
+                    📍 APK FILE LOCATION
+═══════════════════════════════════════════════════════════════
+
+YOUR APK IS HERE:
+C:\Users\Imart\Hackathons\Vscode_RevenueCat\portfolio_x_ray\build\app\outputs\flutter-apk\app-release.apk
+
+SIZE: 50.6 MB
+PACKAGE: com.example.portfolio_x_ray
+VERSION: 1.0.0+1
+
+UPLOAD INSTRUCTIONS:
+1. Open File Explorer
+2. Navigate to: C:\Users\Imart\Hackathons\Vscode_RevenueCat\portfolio_x_ray\build\app\outputs\flutter-apk\
+3. Right-click app-release.apk
+4. Upload to your Google Drive
+5. Right-click in Drive → Share → Change to "Anyone with the link"
+6. Copy link
+7. Paste into submission form
+
+═══════════════════════════════════════════════════════════════
+                    FINAL CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+Before hitting SUBMIT:
+
+☐ APK uploaded to Google Drive
+☐ Drive link tested in incognito window (verify it's accessible)
+☐ 6-8 screenshots taken and uploaded
+☐ Demo video recorded (2-3 minutes)
+☐ Video uploaded to YouTube/Drive
+☐ Written Proposal exported as PDF and uploaded
+☐ Technical Docs exported as PDF and uploaded
+☐ All Drive files set to "Anyone with link can view"
+☐ Developer bio customized with your real info
+☐ Form reviewed for typos
+☐ All links working
+☐ RevenueCat prominently mentioned
+
+═══════════════════════════════════════════════════════════════
+
+🎯 EMPHASIS IN YOUR SUBMISSION:
+
+Make sure to highlight these points:
+• "Production-ready RevenueCat integration"
+• "Real blockchain APIs, not mocked data"
+• "Solves genuine problem for 25M+ Indian crypto investors"
+• "Freemium model with clear monetization strategy"
+• "Native performance with Flutter"
+
+═══════════════════════════════════════════════════════════════

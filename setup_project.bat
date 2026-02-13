@@ -1,0 +1,9 @@
+@echo off
+SET PATH=%PATH%;C:\Program Files\Git\cmd
+ECHO Initializing Project...
+..\tools\flutter\bin\flutter.bat create .
+ECHO Getting Dependencies...
+..\tools\flutter\bin\flutter.bat pub get
+ECHO Analyzing Code...
+..\tools\flutter\bin\flutter.bat analyze
+PAUSE

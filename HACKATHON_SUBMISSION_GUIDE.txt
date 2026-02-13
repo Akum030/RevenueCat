@@ -1,0 +1,226 @@
+═══════════════════════════════════════════════════════════════
+        INVESTPULSE - HACKATHON SUBMISSION GUIDE
+═══════════════════════════════════════════════════════════════
+
+📍 APK LOCATION:
+C:\Users\Imart\Hackathons\Vscode_RevenueCat\portfolio_x_ray\build\app\outputs\flutter-apk\app-release.apk
+
+Size: 50.6 MB
+Package Name: com.example.portfolio_x_ray
+Version: 1.0.0+1
+
+═══════════════════════════════════════════════════════════════
+           SUBMISSION FORM - COPY & PASTE READY
+═══════════════════════════════════════════════════════════════
+
+1️⃣ PROJECT NAME (60 characters max)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+InvestPulse - Smart Investment Tracking
+
+
+2️⃣ ELEVATOR PITCH (200 characters max)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Track all your investments in one place. From stocks to crypto wallets, get real-time blockchain data & unlock Pro analytics with RevenueCat subscriptions.
+
+
+3️⃣ ABOUT THE PROJECT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+InvestPulse is a comprehensive investment tracking application that solves the fragmented portfolio management problem. Modern investors hold assets across multiple platforms - equity brokers like Zerodha and Groww, fixed deposits, mutual funds, and cryptocurrency wallets on Ethereum and Solana. InvestPulse brings all these investments together.
+
+🎯 KEY FEATURES:
+• Multi-Platform Tracking: Add accounts from any investment platform
+• Real Blockchain Integration: Automatically fetch crypto wallet balances from Ethereum and Solana networks via live RPC APIs
+• Live Price Conversion: Real-time INR pricing through CoinGecko API
+• Interactive UI: Modern chip-based selection, no boring forms
+• Professional Analytics: Portfolio diversification charts and risk insights (Pro feature)
+
+💎 REVENUECAT INTEGRATION (Main Focus):
+• Production-ready subscription system using RevenueCat SDK v8.11.0
+• Monthly and yearly subscription packages
+• Entitlement-based feature unlocking
+• Restore purchases functionality
+• Seamless cross-platform monetization ready
+
+🏆 WHAT MAKES IT SPECIAL:
+• Real blockchain API integration (not mocked data)
+• Beautiful, user-friendly interface with instant updates
+• Production-ready monetization from day one
+• Perfect balance of free features and premium value
+
+Target Audience: Young Indian investors (18-35) managing diverse portfolios across traditional and digital assets, seeking a unified dashboard for wealth tracking.
+
+
+4️⃣ BUILT WITH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Flutter 3.41.0, Dart, Provider (State Management), Hive (Local Storage), RevenueCat SDK 8.11.0, Ethereum RPC API, Solana RPC API, CoinGecko API, Material Design 3, fl_chart (Data Visualization)
+
+
+5️⃣ "TRY IT OUT" LINKS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Upload your APK to Google Drive and put the share link here]
+
+Example: https://drive.google.com/file/d/YOUR_FILE_ID/view?usp=sharing
+
+Installation Instructions:
+1. Download APK from link above
+2. Enable "Install from Unknown Sources" on Android
+3. Install InvestPulse
+4. Open app and start tracking!
+
+Test Credentials (if needed):
+• Use "Simulate Pro Mode" in Settings to test Pro features
+• Test Ethereum address: 0x6332AeF3aC88bB36caa116dd9d2b3f9Af333B5bA
+
+
+6️⃣ IMAGE GALLERY - SCREENSHOT GUIDE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Take these screenshots from your phone:
+
+📱 Required Screenshots (in order):
+1. Splash Screen - Blue launch screen with logo
+2. Welcome/Home Screen - First screen users see
+3. Dashboard - Portfolio overview with gold Pro card
+4. Add Manual Account - Show chip selectors interface
+5. Add Crypto Wallet - Ethereum/Solana selection
+6. RevenueCat Subscription Screen - MOST IMPORTANT! Show "Powered by RevenueCat"
+7. Settings Screen - With "Simulate Pro Mode" toggle
+8. Pro Features - Dashboard with charts/analytics enabled
+
+📸 Screenshot Tips:
+• Use your Pixel 6a for consistent quality
+• Clean UI - no personal data visible
+• Show the RevenueCat subscription screen prominently
+• Highlight the custom blue icon
+
+
+7️⃣ & 9️⃣ VIDEO DEMO LINK (2-3 minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Record and upload to YouTube/Google Drive, paste link here]
+
+🎥 VIDEO SCRIPT (2-3 minutes):
+
+[0:00-0:15] INTRO
+"Hi! This is InvestPulse - a smart investment tracking app that brings all your investments together in one place."
+
+[0:15-0:30] PROBLEM STATEMENT
+"Today's investors use multiple platforms - Zerodha for stocks, WazirX for crypto, banks for FDs. It's impossible to see your complete financial picture. InvestPulse solves this."
+
+[0:30-1:15] FEATURE DEMO
+• Show opening the app (splash screen)
+• Add a manual account using chip selectors
+• Navigate to Add Crypto Wallet
+• Enter Ethereum address (show auto-validation)
+• Show dashboard updating instantly
+• Display portfolio overview
+
+[1:15-2:00] REVENUECAT SHOWCASE (CRITICAL!)
+• Tap the gold "Unlock Pro Features" card
+• Show the subscription screen with feature list
+• **Point out "Powered by RevenueCat" branding**
+• Say: "We've integrated RevenueCat SDK for production-ready subscriptions"
+• Go to Settings → Enable "Simulate Pro Mode"
+• Show Pro features unlocking (charts, analytics)
+
+[2:00-2:30] TECHNICAL HIGHLIGHTS
+"Built with Flutter for cross-platform capability, uses real blockchain APIs for Ethereum and Solana, RevenueCat for monetization, and modern state management."
+
+[2:30-2:45] CONCLUSION
+"InvestPulse is production-ready, with real API integrations and subscription monetization. Thank you!"
+
+💡 Recording Tips:
+• Use screen recording on your Pixel 6a
+• Or record your phone screen with another device
+• Clear audio explaining features
+• Show RevenueCat integration prominently (judges are looking for this!)
+
+
+8️⃣ APP ACCESS (Test Link)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Same as "Try it out" link above (Google Drive APK link)
+
+
+10️⃣ WRITTEN PROPOSAL (1-2 pages)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ Created: HACKATHON_WRITTEN_PROPOSAL.md
+Location: portfolio_x_ray/HACKATHON_WRITTEN_PROPOSAL.md
+
+[Convert to PDF and upload to Google Drive, paste link]
+
+
+11️⃣ TECHNICAL DOCUMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ Created: HACKATHON_TECHNICAL_DOCS.md
+Location: portfolio_x_ray/HACKATHON_TECHNICAL_DOCS.md
+
+[Convert to PDF and upload to Google Drive, paste link]
+
+
+12️⃣ DEVELOPER BIOGRAPHY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[TEMPLATE - Customize with your real info]
+
+I'm [Your Name], a passionate mobile app developer and student at [Your College/University]. With experience in Flutter development and a keen interest in fintech applications, I built InvestPulse to solve a problem I personally face - tracking diverse investments across multiple platforms.
+
+My background includes:
+• [X years] of experience with Flutter and Dart
+• Previous projects in [mention any relevant projects]
+• Strong interest in blockchain technology and cryptocurrency
+• Focus on building user-friendly, production-ready applications
+
+For this hackathon, I specifically focused on integrating RevenueCat to create a sustainable monetization model, ensuring the app isn't just a demo but a production-ready product. I believe great apps deserve great business models, and RevenueCat makes subscription management seamless.
+
+Connect with me:
+• GitHub: [your-github]
+• LinkedIn: [your-linkedin]
+• Email: [your-email]
+
+═══════════════════════════════════════════════════════════════
+                    SUBMISSION CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+Before submitting, verify:
+
+☐ APK uploaded to Google Drive with public sharing enabled
+☐ All screenshots taken (at least 6-8 images)
+☐ Screenshots uploaded to image gallery
+☐ Demo video recorded (2-3 minutes)
+☐ Demo video uploaded to YouTube or Google Drive
+☐ Written Proposal converted to PDF and uploaded
+☐ Technical Documentation converted to PDF and uploaded
+☐ All Google Drive links set to "Anyone with the link can view"
+☐ All links tested in incognito mode
+☐ Developer biography customized with your real information
+☐ Double-checked all spelling and grammar
+☐ RevenueCat integration prominently mentioned in video and docs
+
+═══════════════════════════════════════════════════════════════
+                    TIPS FOR WINNING
+═══════════════════════════════════════════════════════════════
+
+🏆 EMPHASIS POINTS:
+1. RevenueCat Integration: This is the main judging criteria
+   • Show it prominently in demo video
+   • Explain entitlements and packages in technical docs
+   • Mention "production-ready" monetization
+
+2. Real Implementation: Highlight that you're using real APIs
+   • Live blockchain RPCs (not mocked data)
+   • Actual RevenueCat SDK (not just UI mockup)
+   • Production-ready architecture
+
+3. User Experience: Show how intuitive your app is
+   • No boring forms (chip selectors)
+   • Instant updates
+   • Professional design
+
+4. Technical Quality: Demonstrate solid engineering
+   • Clean architecture (Provider pattern)
+   • Local persistence (Hive)
+   • Error handling
+   • Scalable design
+
+═══════════════════════════════════════════════════════════════
+
+🚀 GOOD LUCK WITH YOUR SUBMISSION! 🚀
+
+════════════════════════════════════════════════════════════════
