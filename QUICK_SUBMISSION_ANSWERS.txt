@@ -43,6 +43,8 @@ Target Audience: Young Indian investors (18-35) managing diverse portfolios acro
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Flutter 3.41.0, Dart, Provider (State Management), Hive (Local Storage), RevenueCat SDK 8.11.0, Ethereum RPC API, Solana RPC API, CoinGecko API, Material Design 3, fl_chart
 
+GitHub Repository: https://github.com/Akum030/RevenueCat
+
 
 5. TRY IT OUT LINKS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
